@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # OEIS A401860: Complete Unconditional Proof (Lean 4.37.1)
 
 Standalone, zero-import Lean `4.37.1` **complete unconditional proof** of `google-deepmind/formal-conjectures#12821` (`OEIS A401860`: `conjecture_infinitely_many_no_k`).
